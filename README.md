@@ -1,0 +1,1 @@
+# task1_QR-generator
